@@ -1,4 +1,4 @@
-<img width="576" height="455" alt="figure" src="https://github.com/user-attachments/assets/a833bfc0-10d2-413b-b728-109f28d46fd1" />Вопрос:
+Вопрос:
 
 Как минимальное число примеров в листе влияет на accuracy при классификации цифр?
 
