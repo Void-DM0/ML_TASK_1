@@ -35,4 +35,4 @@
 | DummyClassifier (baseline) | 0.10 |
 | DecisionTreeClassifier, min_samples_leaf=1 (test) | 0.825 |
 
-*при выполнении работы использовался ИИ.
+
